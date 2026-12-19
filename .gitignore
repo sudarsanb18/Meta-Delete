@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+venv/
+env/
+__pycache__/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+.pytest_cache/
+
+# Java
+*.class
+target/
+
+# Secrets
+*.pem
+*.key
+
+# Database
+*.db
+*.sqlite3
